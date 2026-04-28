@@ -1,0 +1,1 @@
+pyinstaller   --onefile   --windowed   --icon=DigiAge.ico   --name DigiAge_PlantecNew   main.py  

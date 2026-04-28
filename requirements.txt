@@ -1,0 +1,21 @@
+# --- Core runtime ---
+watchdog>=3.0.0
+pymongo>=4.6.0
+mysql-connector-python>=8.3.0
+
+# --- OCR / PDF handling ---
+pdfplumber>=0.10.3
+pypdf>=4.0.0
+reportlab>=4.1.0
+
+# --- GUI PDF preview (optional but recommended) ---
+pymupdf>=1.23.8
+Pillow>=10.2.0
+
+# --- Utilities ---
+python-dotenv>=1.0.1
+pymupdf
+Pillow
+PyPDF2
+qrcode
+pywebview
